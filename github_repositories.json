@@ -21,6 +21,36 @@
     "category": "GIS & Geospatial"
   },
   {
+    "name": "ae-prompt-repo",
+    "url": "https://github.com/rsnavarro-pe/ae-prompt-repo",
+    "description": "AI-neutral Architecture & Engineering Master Prompt Repository and Prompt Generator",
+    "isPrivate": false,
+    "updatedAt": "2026-11-26",
+    "linkedVercel": [
+      {
+        "id": "prj_LiD5aILYyMmvQM9CHVpa2tFuPxMw",
+        "name": "ae-prompt-repo",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://ae-prompt-repo.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/ae-prompt-repo",
+        "gitRepo": "rsnavarro-pe/ae-prompt-repo",
+        "gitUrl": "https://github.com/rsnavarro-pe/ae-prompt-repo",
+        "updatedAt": "2026-11-26"
+      }
+    ],
+    "category": "Portfolios & Standards"
+  },
+  {
+    "name": "Architecture-Studio",
+    "url": "https://github.com/rsnavarro-pe/Architecture-Studio",
+    "description": "Architecture & Interior Design Studio Web Application",
+    "isPrivate": true,
+    "updatedAt": "2026-11-26",
+    "linkedVercel": [],
+    "category": "AEC & Civil Engineering"
+  },
+  {
     "name": "Broad-Crested-Weir",
     "url": "https://github.com/rsnavarro-pe/Broad-Crested-Weir",
     "description": "Engineering Tool / Repository",
@@ -168,6 +198,36 @@
     "category": "Data & Management Tools"
   },
   {
+    "name": "eng-fin-calculator",
+    "url": "https://github.com/rsnavarro-pe/eng-fin-calculator",
+    "description": "Engineering & Financial Calculator Web Application",
+    "isPrivate": true,
+    "updatedAt": "2026-11-23",
+    "linkedVercel": [],
+    "category": "Data & Management Tools"
+  },
+  {
+    "name": "Engineering-Standards-Navigator",
+    "url": "https://github.com/rsnavarro-pe/Engineering-Standards-Navigator",
+    "description": "South Florida Water & Sewer Engineering Standards Navigator (Broward WWS, Miami-Dade WASD, Palm Beach WUD)",
+    "isPrivate": true,
+    "updatedAt": "2026-11-26",
+    "linkedVercel": [
+      {
+        "id": "prj_T8dAi6gYCGeKuWyyzkMieNJAlRBv",
+        "name": "engineering-standards-navigator",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://engineering-standards-navigator.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/engineering-standards-navigator",
+        "gitRepo": "rsnavarro-pe/Engineering-Standards-Navigator",
+        "gitUrl": "https://github.com/rsnavarro-pe/Engineering-Standards-Navigator",
+        "updatedAt": "2026-11-26"
+      }
+    ],
+    "category": "Portfolios & Standards"
+  },
+  {
     "name": "Engineering_Resources",
     "url": "https://github.com/rsnavarro-pe/Engineering_Resources",
     "description": "Engineering Tool / Repository",
@@ -187,27 +247,6 @@
       }
     ],
     "category": "Portfolios & Standards"
-  },
-  {
-    "name": "EPANET_Toolkit",
-    "url": "https://github.com/rsnavarro-pe/EPANET_Toolkit",
-    "description": "RSN Pipe Network Toolkit (single-file EPANET-style app)",
-    "isPrivate": true,
-    "updatedAt": "2026-11-12",
-    "linkedVercel": [
-      {
-        "id": "prj_gSBaqG6MRrnuyv9DPPViJshGQ3tm",
-        "name": "epanet-toolkit",
-        "framework": "Other",
-        "nodeVersion": "26.x",
-        "liveUrl": "https://epanet-toolkit.vercel.app",
-        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/epanet-toolkit",
-        "gitRepo": "rsnavarro-pe/EPANET_Toolkit",
-        "gitUrl": "https://github.com/rsnavarro-pe/EPANET_Toolkit",
-        "updatedAt": "2026-11-12"
-      }
-    ],
-    "category": "Hydraulics & Water Resources"
   },
   {
     "name": "EPANET-Data-Builder",
@@ -256,7 +295,7 @@
     "url": "https://github.com/rsnavarro-pe/EPANET-Solver",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-29",
     "linkedVercel": [
       {
         "id": "prj_ohjJ3wT6POGhAlQpSbNNaofQZjMP",
@@ -267,6 +306,27 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/epanet-solver",
         "gitRepo": "rsnavarro-pe/EPANET-Solver",
         "gitUrl": "https://github.com/rsnavarro-pe/EPANET-Solver",
+        "updatedAt": "2026-11-29"
+      }
+    ],
+    "category": "Hydraulics & Water Resources"
+  },
+  {
+    "name": "EPANET_Toolkit",
+    "url": "https://github.com/rsnavarro-pe/EPANET_Toolkit",
+    "description": "RSN Pipe Network Toolkit (single-file EPANET-style app)",
+    "isPrivate": true,
+    "updatedAt": "2026-11-12",
+    "linkedVercel": [
+      {
+        "id": "prj_gSBaqG6MRrnuyv9DPPViJshGQ3tm",
+        "name": "epanet-toolkit",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://epanet-toolkit.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/epanet-toolkit",
+        "gitRepo": "rsnavarro-pe/EPANET_Toolkit",
+        "gitUrl": "https://github.com/rsnavarro-pe/EPANET_Toolkit",
         "updatedAt": "2026-11-12"
       }
     ],
@@ -277,7 +337,7 @@
     "url": "https://github.com/rsnavarro-pe/File_Folder_Pro",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_UyZVlmJWr2Qk2IqKw8F9WpNFWGYa",
@@ -288,7 +348,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/file-folder-pro",
         "gitRepo": "rsnavarro-pe/File_Folder_Pro",
         "gitUrl": "https://github.com/rsnavarro-pe/File_Folder_Pro",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "Data & Management Tools"
@@ -319,7 +379,7 @@
     "url": "https://github.com/rsnavarro-pe/Fluid-Mechanics",
     "description": "RSN Incompressible Fluid Mechanics Toolkit: 51 interactive civil engineering calculators, 100% responsive dynamic SVGs, and 205 automated benchmark tests.",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-12-02",
     "linkedVercel": [
       {
         "id": "prj_X8zOFhwCJBeHduppjHeoeUWQc6iA",
@@ -330,7 +390,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/fluid-mechanics",
         "gitRepo": "rsnavarro-pe/Fluid-Mechanics",
         "gitUrl": "https://github.com/rsnavarro-pe/Fluid-Mechanics",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-12-02"
       },
       {
         "id": "prj_X8zOFhwCJBeHduppjHeoeUWQc6iA_asce7-wind",
@@ -617,7 +677,7 @@
     "url": "https://github.com/rsnavarro-pe/GIS-Workbench",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-30",
     "linkedVercel": [
       {
         "id": "prj_dYtfJqfGmRIJCyZk75vDG06g5G46",
@@ -628,7 +688,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/gis-workbench",
         "gitRepo": "rsnavarro-pe/GIS-Workbench",
         "gitUrl": "https://github.com/rsnavarro-pe/GIS-Workbench",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-30"
       }
     ],
     "category": "GIS & Geospatial"
@@ -637,8 +697,8 @@
     "name": "GitHub-and-Vercel-Repo",
     "url": "https://github.com/rsnavarro-pe/GitHub-and-Vercel-Repo",
     "description": "Engineering Tool / Repository",
-    "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "isPrivate": false,
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_05BcaZyMLoPYvF3biwAz8vbuDfL7",
@@ -649,7 +709,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/github-and-vercel-repo",
         "gitRepo": "rsnavarro-pe/GitHub-and-Vercel-Repo",
         "gitUrl": "https://github.com/rsnavarro-pe/GitHub-and-Vercel-Repo",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "Portfolios & Standards"
@@ -785,7 +845,7 @@
     "url": "https://github.com/rsnavarro-pe/Local_Drive_Dashboard",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_9cl96lRWsPyK4n7WYKjZ7uTaPd9F",
@@ -796,7 +856,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/local-drive-dashboard",
         "gitRepo": "rsnavarro-pe/Local_Drive_Dashboard",
         "gitUrl": "https://github.com/rsnavarro-pe/Local_Drive_Dashboard",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "Hydraulics & Water Resources"
@@ -890,7 +950,7 @@
     "url": "https://github.com/rsnavarro-pe/My_Portfolio",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_lwmHcDUi04Sfxc0cGrLOcQorYdQH",
@@ -901,7 +961,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/my-portfolio",
         "gitRepo": "rsnavarro-pe/My_Portfolio",
         "gitUrl": "https://github.com/rsnavarro-pe/My_Portfolio",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "Portfolios & Standards"
@@ -911,7 +971,7 @@
     "url": "https://github.com/rsnavarro-pe/My_Professional_Website",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_BPd43vwTvLVD0Q8KLhkBXHjvyeGb",
@@ -922,7 +982,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/my-professional-website",
         "gitRepo": "rsnavarro-pe/My_Professional_Website",
         "gitUrl": "https://github.com/rsnavarro-pe/My_Professional_Website",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "Portfolios & Standards"
@@ -947,27 +1007,6 @@
       }
     ],
     "category": "Hydraulics & Water Resources"
-  },
-  {
-    "name": "open-pdf-studio",
-    "url": "https://github.com/rsnavarro-pe/open-pdf-studio",
-    "description": "Open PDF Studio: In-Browser Civil Plan PDF Markup & Technical Annotation",
-    "isPrivate": false,
-    "updatedAt": "2026-11-15",
-    "linkedVercel": [
-      {
-        "id": "prj_NEyFya27sAzC9Wy8SiWCN9xAzwsa",
-        "name": "open-pdf-studio",
-        "framework": "Other",
-        "nodeVersion": "26.x",
-        "liveUrl": "https://open-pdf-studio-tau.vercel.app",
-        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/open-pdf-studio",
-        "gitRepo": "rsnavarro-pe/open-pdf-studio",
-        "gitUrl": "https://github.com/rsnavarro-pe/open-pdf-studio",
-        "updatedAt": "2026-11-15"
-      }
-    ],
-    "category": "AEC & Civil Engineering"
   },
   {
     "name": "Orifice-Calculator",
@@ -1037,7 +1076,7 @@
     "url": "https://github.com/rsnavarro-pe/Personal-Wikipedia",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_tXky5o41a0oQbiKp6Y4eM8kWDA4h",
@@ -1048,7 +1087,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/my-wikipedia",
         "gitRepo": "rsnavarro-pe/Personal-Wikipedia",
         "gitUrl": "https://github.com/rsnavarro-pe/Personal-Wikipedia",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "Portfolios & Standards"
@@ -1105,7 +1144,7 @@
       {
         "id": "prj_4MrjjJaK6Dvf3blHYM2HUEbt3b7Q",
         "name": "pressurized-flow",
-        "framework": "Other",
+        "framework": "Darcy-Weisbach / Colebrook",
         "nodeVersion": "26.x",
         "liveUrl": "https://pressurized-flow.vercel.app",
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/pressurized-flow",
@@ -1117,32 +1156,11 @@
     "category": "Hydraulics & Water Resources"
   },
   {
-    "name": "Project_Manager",
-    "url": "https://github.com/rsnavarro-pe/Project_Manager",
-    "description": "Civil Project Task & Schedule Manager",
-    "isPrivate": true,
-    "updatedAt": "2026-11-15",
-    "linkedVercel": [
-      {
-        "id": "prj_vPNpGN4pPKtnYz7L2Pyir9Lj9P3E",
-        "name": "project-manager",
-        "framework": "Other",
-        "nodeVersion": "24.x",
-        "liveUrl": "https://project-manager-ten-nu.vercel.app",
-        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/project-manager",
-        "gitRepo": "rsnavarro-pe/Project_Manager",
-        "gitUrl": "https://github.com/rsnavarro-pe/Project_Manager",
-        "updatedAt": "2026-11-15"
-      }
-    ],
-    "category": "AEC & Civil Engineering"
-  },
-  {
     "name": "Project-Management-Suite",
     "url": "https://github.com/rsnavarro-pe/Project-Management-Suite",
     "description": "AEC Civil Engineering Project Management & Delivery Suite",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_RI4r1BCP72iEfcrPEwYcysmu5cc5",
@@ -1153,7 +1171,28 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/project-management-suite",
         "gitRepo": "rsnavarro-pe/Project-Management-Suite",
         "gitUrl": "https://github.com/rsnavarro-pe/Project-Management-Suite",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "Project_Manager",
+    "url": "https://github.com/rsnavarro-pe/Project_Manager",
+    "description": "Civil Project Task & Schedule Manager",
+    "isPrivate": true,
+    "updatedAt": "2026-11-25",
+    "linkedVercel": [
+      {
+        "id": "prj_vPNpGN4pPKtnYz7L2Pyir9Lj9P3E",
+        "name": "project-manager",
+        "framework": "Other",
+        "nodeVersion": "24.x",
+        "liveUrl": "https://project-manager-ten-nu.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/project-manager",
+        "gitRepo": "rsnavarro-pe/Project_Manager",
+        "gitUrl": "https://github.com/rsnavarro-pe/Project_Manager",
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "AEC & Civil Engineering"
@@ -1180,11 +1219,53 @@
     "category": "Hydraulics & Water Resources"
   },
   {
+    "name": "RSN-ArchiCAD-Studio",
+    "url": "https://github.com/rsnavarro-pe/RSN-ArchiCAD-Studio",
+    "description": "RSN ArchiCAD Studio \u2014 AI Architectural & Interior Design Studio",
+    "isPrivate": true,
+    "updatedAt": "2026-11-27",
+    "linkedVercel": [
+      {
+        "id": "prj_uzfY2kV05PUF9UhDZ5ka8mb84hXh",
+        "name": "rsn-archicad-studio",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://rsn-archicad-studio.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-archicad-studio",
+        "gitRepo": "rsnavarro-pe/RSN-ArchiCAD-Studio",
+        "gitUrl": "https://github.com/rsnavarro-pe/RSN-ArchiCAD-Studio",
+        "updatedAt": "2026-11-27"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "rsn-audio-video-studio",
+    "url": "https://github.com/rsnavarro-pe/rsn-audio-video-studio",
+    "description": "RSN Audio-Video Studio \u2014 Web-Based English Audio & Video Transcription Studio",
+    "isPrivate": false,
+    "updatedAt": "2026-11-21",
+    "linkedVercel": [
+      {
+        "id": "prj_6H3CfgfLBxGylTPWyQtuBaIKxcms",
+        "name": "rsn-audio-video-studio",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://rsn-audio-video-studio.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-audio-video-studio",
+        "gitRepo": "rsnavarro-pe/rsn-audio-video-studio",
+        "gitUrl": "https://github.com/rsnavarro-pe/rsn-audio-video-studio",
+        "updatedAt": "2026-11-21"
+      }
+    ],
+    "category": "Data & Management Tools"
+  },
+  {
     "name": "rsn-calcsheet",
     "url": "https://github.com/rsnavarro-pe/rsn-calcsheet",
-    "description": "RSN CalcSheet — US Customary Structural & Civil/Site Engineering Calculation Webapp",
+    "description": "RSN CalcSheet \u2014 US Customary Structural & Civil/Site Engineering Calculation Webapp",
     "isPrivate": false,
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-11-25",
     "linkedVercel": [
       {
         "id": "prj_xzG05mRKEmpFGXbK3CsH73m3BPrQ",
@@ -1195,7 +1276,7 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-calcsheet",
         "gitRepo": "rsnavarro-pe/rsn-calcsheet",
         "gitUrl": "https://github.com/rsnavarro-pe/rsn-calcsheet",
-        "updatedAt": "2026-11-15"
+        "updatedAt": "2026-11-25"
       }
     ],
     "category": "AEC & Civil Engineering"
@@ -1205,7 +1286,7 @@
     "url": "https://github.com/rsnavarro-pe/RSN-Calculator",
     "description": "Engineering Tool / Repository",
     "isPrivate": true,
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-23",
     "linkedVercel": [
       {
         "id": "prj_sPlIAbuG46xvjKn5pGL070VHOt7D",
@@ -1216,10 +1297,100 @@
         "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-calculator",
         "gitRepo": "rsnavarro-pe/RSN-Calculator",
         "gitUrl": "https://github.com/rsnavarro-pe/RSN-Calculator",
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-11-23"
       }
     ],
     "category": "Data & Management Tools"
+  },
+  {
+    "name": "RSN-Chatbot",
+    "url": "https://github.com/rsnavarro-pe/RSN-Chatbot",
+    "description": "RSN AI Engineering Assistant Chatbot",
+    "isPrivate": true,
+    "updatedAt": "2026-11-27",
+    "linkedVercel": [],
+    "category": "Data & Management Tools"
+  },
+  {
+    "name": "rsn-civil-cad-mcp",
+    "url": "https://github.com/rsnavarro-pe/rsn-civil-cad-mcp",
+    "description": "RSN Civil CAD MCP \u2014 Local stdio MCP Server for BricsCAD Civil Inspection, QA/QC & Site Design",
+    "isPrivate": true,
+    "updatedAt": "2026-11-29",
+    "linkedVercel": [],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "rsn-cost-estimator",
+    "url": "https://github.com/rsnavarro-pe/rsn-cost-estimator",
+    "description": "RSN Cost Estimator \u2014 US Customary Web-Based Construction Cost Estimating App",
+    "isPrivate": true,
+    "updatedAt": "2026-11-26",
+    "linkedVercel": [
+      {
+        "id": "prj_AUXEKTlG8qZvjkpYcA26KavPJXDh",
+        "name": "rsn-cost-estimator",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://rsn-cost-estimator.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-cost-estimator",
+        "gitRepo": "rsnavarro-pe/rsn-cost-estimator",
+        "gitUrl": "https://github.com/rsnavarro-pe/rsn-cost-estimator",
+        "updatedAt": "2026-11-26"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "RSN-Documents",
+    "url": "https://github.com/rsnavarro-pe/RSN-Documents",
+    "description": "RSN Folio \u2014 Browser-First File Manager, PDF Studio & Media Hub",
+    "isPrivate": true,
+    "updatedAt": "2026-11-26",
+    "linkedVercel": [
+      {
+        "id": "prj_3xB6mn1trBvxlznpoBvnVcbc6bFY",
+        "name": "rsn-documents",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://rsn-documents.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-documents",
+        "gitRepo": "rsnavarro-pe/RSN-Documents",
+        "gitUrl": "https://github.com/rsnavarro-pe/RSN-Documents",
+        "updatedAt": "2026-11-26"
+      }
+    ],
+    "category": "Data & Management Tools"
+  },
+  {
+    "name": "rsn-engineering-calcs-mcp",
+    "url": "https://github.com/rsnavarro-pe/rsn-engineering-calcs-mcp",
+    "description": "RSN Engineering Calcs MCP \u2014 Deterministic Civil & Water-Resources Engineering Calculation Tools",
+    "isPrivate": true,
+    "updatedAt": "2026-11-30",
+    "linkedVercel": [],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "rsn-pdf-studio",
+    "url": "https://github.com/rsnavarro-pe/rsn-pdf-studio",
+    "description": "RSN PDF Studio \u2014 In-Browser Civil Plan PDF Markup & Technical Annotation",
+    "isPrivate": false,
+    "updatedAt": "2026-12-01",
+    "linkedVercel": [
+      {
+        "id": "prj_HEs9M41JLGu6I1yh774lQ9Tm4lGY",
+        "name": "rsn-pdf-studio",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://rsn-pdf-studio.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-pdf-studio",
+        "gitRepo": "rsnavarro-pe/rsn-pdf-studio",
+        "gitUrl": "https://github.com/rsnavarro-pe/rsn-pdf-studio",
+        "updatedAt": "2026-12-01"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
   },
   {
     "name": "RSN-SWMM-Toolkit",
@@ -1390,6 +1561,69 @@
     "category": "Hydrology & Stormwater"
   },
   {
+    "name": "traffic-sight-turn-app",
+    "url": "https://github.com/rsnavarro-pe/traffic-sight-turn-app",
+    "description": "Traffic Sight Distance & Turn Lane Analysis Calculator",
+    "isPrivate": false,
+    "updatedAt": "2026-11-25",
+    "linkedVercel": [
+      {
+        "id": "prj_pJielBtvjymitcdjgUn63jfHyqU0",
+        "name": "traffic-sight-turn-app",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://traffic-sight-turn-app.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/traffic-sight-turn-app",
+        "gitRepo": "rsnavarro-pe/traffic-sight-turn-app",
+        "gitUrl": "https://github.com/rsnavarro-pe/traffic-sight-turn-app",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "traffic-study-app",
+    "url": "https://github.com/rsnavarro-pe/traffic-study-app",
+    "description": "Traffic Impact Study & Trip Generation Analysis App",
+    "isPrivate": true,
+    "updatedAt": "2026-11-25",
+    "linkedVercel": [
+      {
+        "id": "prj_7anRAO8Pbejveh6nhNSFrcjfl7hU",
+        "name": "traffic-study-app",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://traffic-study-app.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/traffic-study-app",
+        "gitRepo": "rsnavarro-pe/traffic-study-app",
+        "gitUrl": "https://github.com/rsnavarro-pe/traffic-study-app",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "name": "traffic-warrant-app",
+    "url": "https://github.com/rsnavarro-pe/traffic-warrant-app",
+    "description": "MUTCD Traffic Signal & All-Way Stop Warrant Analysis App",
+    "isPrivate": true,
+    "updatedAt": "2026-11-25",
+    "linkedVercel": [
+      {
+        "id": "prj_aLFHfQXrzmPMSTHVHCSd0PUbcOA0",
+        "name": "traffic-warrant-app",
+        "framework": "Other",
+        "nodeVersion": "26.x",
+        "liveUrl": "https://traffic-warrant-app.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/traffic-warrant-app",
+        "gitRepo": "rsnavarro-pe/traffic-warrant-app",
+        "gitUrl": "https://github.com/rsnavarro-pe/traffic-warrant-app",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
+  },
+  {
     "name": "Uniform-Open-Channel",
     "url": "https://github.com/rsnavarro-pe/Uniform-Open-Channel",
     "description": "Engineering Tool / Repository",
@@ -1413,7 +1647,7 @@
   {
     "name": "Unit-Converter",
     "url": "https://github.com/rsnavarro-pe/Unit-Converter",
-    "description": "Unit Converter · a RSN Engineering Tool",
+    "description": "Unit Converter \u00b7 a RSN Engineering Tool",
     "isPrivate": true,
     "updatedAt": "2026-11-12",
     "linkedVercel": [
@@ -1430,27 +1664,6 @@
       }
     ],
     "category": "Data & Management Tools"
-  },
-  {
-    "name": "water_meter_install",
-    "url": "https://github.com/rsnavarro-pe/water_meter_install",
-    "description": "Civil Utility Water Meter Installation QA/QC & Inspection Log",
-    "isPrivate": true,
-    "updatedAt": "2026-11-12",
-    "linkedVercel": [
-      {
-        "id": "prj_JRohFwG3voEz1L2AyplaMnheTAAA",
-        "name": "water-meter-install",
-        "framework": "Other",
-        "nodeVersion": "24.x",
-        "liveUrl": "https://water-meter-install.vercel.app",
-        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/water-meter-install",
-        "gitRepo": "rsnavarro-pe/water_meter_install",
-        "gitUrl": "https://github.com/rsnavarro-pe/water_meter_install",
-        "updatedAt": "2026-11-12"
-      }
-    ],
-    "category": "AEC & Civil Engineering"
   },
   {
     "name": "Water-Demand",
@@ -1472,6 +1685,27 @@
       }
     ],
     "category": "Hydraulics & Water Resources"
+  },
+  {
+    "name": "water_meter_install",
+    "url": "https://github.com/rsnavarro-pe/water_meter_install",
+    "description": "Civil Utility Water Meter Installation QA/QC & Inspection Log",
+    "isPrivate": true,
+    "updatedAt": "2026-11-12",
+    "linkedVercel": [
+      {
+        "id": "prj_JRohFwG3voEz1L2AyplaMnheTAAA",
+        "name": "water-meter-install",
+        "framework": "Other",
+        "nodeVersion": "24.x",
+        "liveUrl": "https://water-meter-install.vercel.app",
+        "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/water-meter-install",
+        "gitRepo": "rsnavarro-pe/water_meter_install",
+        "gitUrl": "https://github.com/rsnavarro-pe/water_meter_install",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "category": "AEC & Civil Engineering"
   },
   {
     "name": "Weir-Calculator",

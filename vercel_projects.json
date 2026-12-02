@@ -12,6 +12,18 @@
     "category": "GIS & Geospatial"
   },
   {
+    "id": "prj_LiD5aILYyMmvQM9CHVpa2tFuPxMw",
+    "name": "ae-prompt-repo",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://ae-prompt-repo.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/ae-prompt-repo",
+    "gitRepo": "rsnavarro-pe/ae-prompt-repo",
+    "gitUrl": "https://github.com/rsnavarro-pe/ae-prompt-repo",
+    "updatedAt": "2026-11-26",
+    "category": "Portfolios & Standards"
+  },
+  {
     "id": "prj_HAvGS2G0RelZXC0vV80PFVdSKvUO",
     "name": "broad-crested-weir",
     "framework": "Other",
@@ -108,6 +120,18 @@
     "category": "Portfolios & Standards"
   },
   {
+    "id": "prj_T8dAi6gYCGeKuWyyzkMieNJAlRBv",
+    "name": "engineering-standards-navigator",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://engineering-standards-navigator.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/engineering-standards-navigator",
+    "gitRepo": "rsnavarro-pe/Engineering-Standards-Navigator",
+    "gitUrl": "https://github.com/rsnavarro-pe/Engineering-Standards-Navigator",
+    "updatedAt": "2026-11-26",
+    "category": "Portfolios & Standards"
+  },
+  {
     "id": "prj_hjqtdnndhAfyXs0skEvGiaNMkqvP",
     "name": "epanet-data-builder",
     "framework": "Other",
@@ -128,7 +152,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/epanet-solver",
     "gitRepo": "rsnavarro-pe/EPANET-Solver",
     "gitUrl": "https://github.com/rsnavarro-pe/EPANET-Solver",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-29",
     "category": "Hydraulics & Water Resources"
   },
   {
@@ -152,7 +176,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/file-folder-pro",
     "gitRepo": "rsnavarro-pe/File_Folder_Pro",
     "gitUrl": "https://github.com/rsnavarro-pe/File_Folder_Pro",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "Data & Management Tools"
   },
   {
@@ -176,7 +200,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/fluid-mechanics",
     "gitRepo": "rsnavarro-pe/Fluid-Mechanics",
     "gitUrl": "https://github.com/rsnavarro-pe/Fluid-Mechanics",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-12-02",
     "category": "Hydraulics & Water Resources"
   },
   {
@@ -296,7 +320,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/gis-workbench",
     "gitRepo": "rsnavarro-pe/GIS-Workbench",
     "gitUrl": "https://github.com/rsnavarro-pe/GIS-Workbench",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-30",
     "category": "GIS & Geospatial"
   },
   {
@@ -308,7 +332,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/github-and-vercel-repo",
     "gitRepo": "rsnavarro-pe/GitHub-and-Vercel-Repo",
     "gitUrl": "https://github.com/rsnavarro-pe/GitHub-and-Vercel-Repo",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "Portfolios & Standards"
   },
   {
@@ -392,7 +416,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/local-drive-dashboard",
     "gitRepo": "rsnavarro-pe/Local_Drive_Dashboard",
     "gitUrl": "https://github.com/rsnavarro-pe/Local_Drive_Dashboard",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "Hydraulics & Water Resources"
   },
   {
@@ -452,7 +476,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/my-portfolio",
     "gitRepo": "rsnavarro-pe/My_Portfolio",
     "gitUrl": "https://github.com/rsnavarro-pe/My_Portfolio",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "Portfolios & Standards"
   },
   {
@@ -464,7 +488,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/my-professional-website",
     "gitRepo": "rsnavarro-pe/My_Professional_Website",
     "gitUrl": "https://github.com/rsnavarro-pe/My_Professional_Website",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "Portfolios & Standards"
   },
   {
@@ -476,7 +500,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/my-wikipedia",
     "gitRepo": "rsnavarro-pe/Personal-Wikipedia",
     "gitUrl": "https://github.com/rsnavarro-pe/Personal-Wikipedia",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "Portfolios & Standards"
   },
   {
@@ -490,18 +514,6 @@
     "gitUrl": "https://github.com/rsnavarro-pe/Non-Uniform-Flow",
     "updatedAt": "2026-11-12",
     "category": "Hydraulics & Water Resources"
-  },
-  {
-    "id": "prj_NEyFya27sAzC9Wy8SiWCN9xAzwsa",
-    "name": "open-pdf-studio",
-    "framework": "Other",
-    "nodeVersion": "26.x",
-    "liveUrl": "https://open-pdf-studio-tau.vercel.app",
-    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/open-pdf-studio",
-    "gitRepo": "rsnavarro-pe/open-pdf-studio",
-    "gitUrl": "https://github.com/rsnavarro-pe/open-pdf-studio",
-    "updatedAt": "2026-11-15",
-    "category": "AEC & Civil Engineering"
   },
   {
     "id": "prj_xz2GxtByQ01Y8RDGImrdHJnaOOyx",
@@ -584,7 +596,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/project-management-suite",
     "gitRepo": "rsnavarro-pe/Project-Management-Suite",
     "gitUrl": "https://github.com/rsnavarro-pe/Project-Management-Suite",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-25",
     "category": "AEC & Civil Engineering"
   },
   {
@@ -596,7 +608,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/project-manager",
     "gitRepo": "rsnavarro-pe/Project_Manager",
     "gitUrl": "https://github.com/rsnavarro-pe/Project_Manager",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-11-25",
     "category": "AEC & Civil Engineering"
   },
   {
@@ -612,6 +624,30 @@
     "category": "Hydraulics & Water Resources"
   },
   {
+    "id": "prj_uzfY2kV05PUF9UhDZ5ka8mb84hXh",
+    "name": "rsn-archicad-studio",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://rsn-archicad-studio.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-archicad-studio",
+    "gitRepo": "rsnavarro-pe/RSN-ArchiCAD-Studio",
+    "gitUrl": "https://github.com/rsnavarro-pe/RSN-ArchiCAD-Studio",
+    "updatedAt": "2026-11-27",
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "id": "prj_6H3CfgfLBxGylTPWyQtuBaIKxcms",
+    "name": "rsn-audio-video-studio",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://rsn-audio-video-studio.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-audio-video-studio",
+    "gitRepo": "rsnavarro-pe/rsn-audio-video-studio",
+    "gitUrl": "https://github.com/rsnavarro-pe/rsn-audio-video-studio",
+    "updatedAt": "2026-11-21",
+    "category": "Data & Management Tools"
+  },
+  {
     "id": "prj_xzG05mRKEmpFGXbK3CsH73m3BPrQ",
     "name": "rsn-calcsheet",
     "framework": "Other",
@@ -620,7 +656,7 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-calcsheet",
     "gitRepo": "rsnavarro-pe/rsn-calcsheet",
     "gitUrl": "https://github.com/rsnavarro-pe/rsn-calcsheet",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-11-25",
     "category": "AEC & Civil Engineering"
   },
   {
@@ -632,8 +668,44 @@
     "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-calculator",
     "gitRepo": "rsnavarro-pe/RSN-Calculator",
     "gitUrl": "https://github.com/rsnavarro-pe/RSN-Calculator",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-11-23",
     "category": "Data & Management Tools"
+  },
+  {
+    "id": "prj_AUXEKTlG8qZvjkpYcA26KavPJXDh",
+    "name": "rsn-cost-estimator",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://rsn-cost-estimator.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-cost-estimator",
+    "gitRepo": "rsnavarro-pe/rsn-cost-estimator",
+    "gitUrl": "https://github.com/rsnavarro-pe/rsn-cost-estimator",
+    "updatedAt": "2026-11-26",
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "id": "prj_3xB6mn1trBvxlznpoBvnVcbc6bFY",
+    "name": "rsn-documents",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://rsn-documents.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-documents",
+    "gitRepo": "rsnavarro-pe/RSN-Documents",
+    "gitUrl": "https://github.com/rsnavarro-pe/RSN-Documents",
+    "updatedAt": "2026-11-26",
+    "category": "Data & Management Tools"
+  },
+  {
+    "id": "prj_HEs9M41JLGu6I1yh774lQ9Tm4lGY",
+    "name": "rsn-pdf-studio",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://rsn-pdf-studio.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/rsn-pdf-studio",
+    "gitRepo": "rsnavarro-pe/rsn-pdf-studio",
+    "gitUrl": "https://github.com/rsnavarro-pe/rsn-pdf-studio",
+    "updatedAt": "2026-12-01",
+    "category": "AEC & Civil Engineering"
   },
   {
     "id": "prj_mwZgNYPZPCO2T1B9SohZNGdXv7c6",
@@ -730,6 +802,42 @@
     "gitUrl": "https://github.com/rsnavarro-pe/Time-of-Concentration",
     "updatedAt": "2026-11-12",
     "category": "Hydrology & Stormwater"
+  },
+  {
+    "id": "prj_pJielBtvjymitcdjgUn63jfHyqU0",
+    "name": "traffic-sight-turn-app",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://traffic-sight-turn-app.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/traffic-sight-turn-app",
+    "gitRepo": "rsnavarro-pe/traffic-sight-turn-app",
+    "gitUrl": "https://github.com/rsnavarro-pe/traffic-sight-turn-app",
+    "updatedAt": "2026-11-25",
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "id": "prj_7anRAO8Pbejveh6nhNSFrcjfl7hU",
+    "name": "traffic-study-app",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://traffic-study-app.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/traffic-study-app",
+    "gitRepo": "rsnavarro-pe/traffic-study-app",
+    "gitUrl": "https://github.com/rsnavarro-pe/traffic-study-app",
+    "updatedAt": "2026-11-25",
+    "category": "AEC & Civil Engineering"
+  },
+  {
+    "id": "prj_aLFHfQXrzmPMSTHVHCSd0PUbcOA0",
+    "name": "traffic-warrant-app",
+    "framework": "Other",
+    "nodeVersion": "26.x",
+    "liveUrl": "https://traffic-warrant-app.vercel.app",
+    "dashboardUrl": "https://vercel.com/rsnavarro-pes-projects/traffic-warrant-app",
+    "gitRepo": "rsnavarro-pe/traffic-warrant-app",
+    "gitUrl": "https://github.com/rsnavarro-pe/traffic-warrant-app",
+    "updatedAt": "2026-11-25",
+    "category": "AEC & Civil Engineering"
   },
   {
     "id": "prj_RA4vYcNa2FU25wrGrwFvIrLhXAK7",
